@@ -1,6 +1,6 @@
 # macOS / Lima Platform Notes
 
-*Distilled from: `docs/macos-arm64-plan.md`, `docs/macos-native-arm64-qemu-redistribution-plan.md`, `docs/macos-release-native-arm64-plan.md` (still on disk), and `docs/macos-auto-profile-existing-machine-fix.md` (history-only — `git show HEAD~1:docs/macos-auto-profile-existing-machine-fix.md`).*
+*Distilled from `docs/macos-arm64-plan.md`, `docs/macos-native-arm64-qemu-redistribution-plan.md`, `docs/macos-release-native-arm64-plan.md`, and `docs/macos-auto-profile-existing-machine-fix.md` — all now history-only, removed from the public tree once this page absorbed their durable content (`git show <pre-removal-commit>:<path>` to recover any of them).*
 
 iolbox has no macOS-native VM layer of its own. On Apple Silicon it hands the
 Linux runtime off to a user-installed [Lima](https://lima-vm.io/) VM and drives
